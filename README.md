@@ -10,6 +10,9 @@ Android countdown view，use canvas draw，supports multiple styles
 
 [Download demo apk](https://raw.githubusercontent.com/iwgang/CountdownView/master/demoapk/Demo_2.1.apk)
 
+### Documentation
+- **API reference**: [`docs/API.md`](docs/API.md)
+
 ### Screenshot
 <img src="https://raw.githubusercontent.com/iwgang/CountdownView/master/screenshot/s_main.png" width="400px" height="650px"/>
 
