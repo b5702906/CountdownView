@@ -10,6 +10,9 @@ Android倒计时控件，使用Canvas绘制，支持多种样式
 
 [下载DemoAPK](https://raw.githubusercontent.com/iwgang/CountdownView/master/demoapk/Demo_2.1.apk)
 
+### 文档
+- **API 文档**: [`docs/API.md`](docs/API.md)
+
 ### Screenshot
 <img src="https://raw.githubusercontent.com/iwgang/CountdownView/master/screenshot/s_main.png" width="400px" height="650px"/>
 
